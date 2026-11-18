@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;  /*1 valor - Em cima e em baixo ; 2 valor - direita e esquerda*/
+}
+
+header {
+    background-color: #2c1810;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+}
+
+navbar {
+    display: flex;
+    justify-content: space-between;
+}
